@@ -4,6 +4,9 @@ settings:
   autoInstallPeers: true
   excludeLinksFromLockfile: false
 
+patchedDependencies:
+  '@hazem3500/feedback@0.6.1': 97304e7c5e828f392dd3302a535c6360c2611a8b631cb131921c955b35f52086
+
 importers:
 
   .:
@@ -22,7 +25,7 @@ importers:
         version: 11.14.1(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1))(@types/react@19.3.3)(react@19.3.1)
       '@hazem3500/feedback':
         specifier: 0.6.1
-        version: 0.6.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        version: 0.6.1(patch_hash=97304e7c5e828f392dd3302a535c6360c2611a8b631cb131921c955b35f52086)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       cookie:
         specifier: ^2.0.2
         version: 2.0.2
@@ -4070,7 +4073,7 @@ snapshots:
       '@eslint/core': 0.17.0
       levn: 0.4.1
 
-  '@hazem3500/feedback@0.6.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@hazem3500/feedback@0.6.1(patch_hash=97304e7c5e828f392dd3302a535c6360c2611a8b631cb131921c955b35f52086)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       modern-screenshot: 4.7.0
       react: 19.3.1
