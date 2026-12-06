@@ -5,7 +5,3 @@ allowBuilds:
 # Our own packages ship from GitHub Packages and are used the day they publish.
 minimumReleaseAgeExclude:
   - '@hazem3500/*'
-# @hazem3500/feedback 0.6.x renders its toast portal during server rendering (document.body), which breaks
-# prerendering. Drop this patch once the package guards it upstream.
-patchedDependencies:
-  '@hazem3500/feedback@0.6.1': patches/@hazem3500__feedback@0.6.1.patch
