@@ -4,9 +4,6 @@ settings:
   autoInstallPeers: true
   excludeLinksFromLockfile: false
 
-patchedDependencies:
-  '@hazem3500/feedback@0.6.1': 97304e7c5e828f392dd3302a535c6360c2611a8b631cb131921c955b35f52086
-
 importers:
 
   .:
@@ -24,8 +21,8 @@ importers:
         specifier: ^11.14.1
         version: 11.14.1(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1))(@types/react@19.3.3)(react@19.3.1)
       '@hazem3500/feedback':
-        specifier: 0.6.1
-        version: 0.6.1(patch_hash=97304e7c5e828f392dd3302a535c6360c2611a8b631cb131921c955b35f52086)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: 0.6.2
+        version: 0.6.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       cookie:
         specifier: ^2.0.2
         version: 2.0.2
@@ -532,8 +529,8 @@ packages:
     resolution: {integrity: sha512-43/qtrDUokr7LJqoF2c3+RInu/t4zfrpYdoSDfYyhg52rwLV6TnOvdG4fXm7IkSB3wErkcmJS9iEhjVtOSEjjA==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
 
-  '@hazem3500/feedback@0.6.1':
-    resolution: {integrity: sha512-VdkNbbm5AfIhhuQaXDBp/tmXtpdYLcA+vRQq3p2PYGnudR9Sxa8MpQBtYBuc2PBiqM9YYZJTcVziM/2ZBycWZQ==, tarball: https://npm.pkg.github.com/download/@hazem3500/feedback/0.6.1/1c1c547d3c073ba004f1150468ab7a397e0251db}
+  '@hazem3500/feedback@0.6.2':
+    resolution: {integrity: sha512-vl+NSYRKBj9lNOfw8E6buXD4eF+Afc73W+a1jQdaPmfJcVpqyJpZivEUN/Y3jdcuiRlRPu/PcBYyo/fRQEDcxA==, tarball: https://npm.pkg.github.com/download/@hazem3500/feedback/0.6.2/5015256e956882846e61d3423112ad59a5fcf1f8}
     peerDependencies:
       react: '>=18.2'
       react-dom: '>=18.2'
@@ -4073,7 +4070,7 @@ snapshots:
       '@eslint/core': 0.17.0
       levn: 0.4.1
 
-  '@hazem3500/feedback@0.6.1(patch_hash=97304e7c5e828f392dd3302a535c6360c2611a8b631cb131921c955b35f52086)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@hazem3500/feedback@0.6.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       modern-screenshot: 4.7.0
       react: 19.3.1
