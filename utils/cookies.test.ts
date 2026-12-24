@@ -14,5 +14,8 @@ describe('cookies', () => {
     expect(savedDob(parseCookies(req()))).toBeNull()
     expect(savedDob(parseCookies(req('lifeInfo=not-json')))).toBeNull()
     expect(savedDob(parseCookies(req('lifeInfo=%7B%7D')))).toBeNull()
+    const withDob = (dob: unknown) => `lifeInfo=${encodeURIComponent(JSON.stringify({ dob }))}`
+    expect(savedDob(parseCookies(req(withDob(19950317))))).toBeNull()
+    expect(savedDob(parseCookies(req(withDob(''))))).toBeNull()
   })
 })
