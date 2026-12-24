@@ -10,7 +10,7 @@ export function savedDob(cookies: Record<string, string | undefined>): string | 
   if (!cookies.lifeInfo) return null
   try {
     const dob = JSON.parse(cookies.lifeInfo)?.dob
-    return typeof dob === 'string' && dob ? dob : null
+    return dob ? dob : null
   } catch {
     return null
   }
